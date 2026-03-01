@@ -1,0 +1,9 @@
+com\easyshop\auth_service\dto\request\RegisterRequest.class
+com\easyshop\auth_service\controller\AuthController.class
+com\easyshop\auth_service\AuthenticationServiceApplication.class
+com\easyshop\auth_service\dto\request\LoginRequest.class
+com\easyshop\auth_service\dto\response\AuthResponse.class
+com\easyshop\auth_service\service\AuthService.class
+com\easyshop\auth_service\entity\Users.class
+com\easyshop\auth_service\config\SecurityConfig.class
+com\easyshop\auth_service\repository\UserRepository.class

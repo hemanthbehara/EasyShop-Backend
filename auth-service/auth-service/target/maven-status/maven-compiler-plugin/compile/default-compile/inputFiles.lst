@@ -1,0 +1,9 @@
+E:\EasyShop\auth-service\auth-service\src\main\java\com\easyshop\auth_service\AuthenticationServiceApplication.java
+E:\EasyShop\auth-service\auth-service\src\main\java\com\easyshop\auth_service\config\SecurityConfig.java
+E:\EasyShop\auth-service\auth-service\src\main\java\com\easyshop\auth_service\controller\AuthController.java
+E:\EasyShop\auth-service\auth-service\src\main\java\com\easyshop\auth_service\dto\request\LoginRequest.java
+E:\EasyShop\auth-service\auth-service\src\main\java\com\easyshop\auth_service\dto\request\RegisterRequest.java
+E:\EasyShop\auth-service\auth-service\src\main\java\com\easyshop\auth_service\dto\response\AuthResponse.java
+E:\EasyShop\auth-service\auth-service\src\main\java\com\easyshop\auth_service\entity\Users.java
+E:\EasyShop\auth-service\auth-service\src\main\java\com\easyshop\auth_service\repository\UserRepository.java
+E:\EasyShop\auth-service\auth-service\src\main\java\com\easyshop\auth_service\service\AuthService.java

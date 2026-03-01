@@ -1,0 +1,7 @@
+com\easyshop\catalog_serivce\repository\CatalogRepository.class
+com\easyshop\catalog_serivce\dto\ProductDto.class
+com\easyshop\catalog_serivce\entity\Product.class
+com\easyshop\catalog_serivce\enums\ProductStatus.class
+com\easyshop\catalog_serivce\controller\CatalogController.class
+com\easyshop\catalog_serivce\service\CatalogService.class
+com\easyshop\catalog_serivce\CatalogSerivceApplication.class

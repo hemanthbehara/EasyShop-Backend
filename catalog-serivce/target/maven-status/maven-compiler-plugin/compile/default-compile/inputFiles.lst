@@ -1,0 +1,7 @@
+E:\EasyShop\catalog-serivce\src\main\java\com\easyshop\catalog_serivce\CatalogSerivceApplication.java
+E:\EasyShop\catalog-serivce\src\main\java\com\easyshop\catalog_serivce\controller\CatalogController.java
+E:\EasyShop\catalog-serivce\src\main\java\com\easyshop\catalog_serivce\dto\ProductDto.java
+E:\EasyShop\catalog-serivce\src\main\java\com\easyshop\catalog_serivce\entity\Product.java
+E:\EasyShop\catalog-serivce\src\main\java\com\easyshop\catalog_serivce\enums\ProductStatus.java
+E:\EasyShop\catalog-serivce\src\main\java\com\easyshop\catalog_serivce\repository\CatalogRepository.java
+E:\EasyShop\catalog-serivce\src\main\java\com\easyshop\catalog_serivce\service\CatalogService.java
